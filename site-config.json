@@ -1,0 +1,112 @@
+{
+ "v": 1792093245804,
+ "ann": {
+  "on": 0,
+  "id": "1791756350607",
+  "type": "hot",
+  "text": "",
+  "link": "",
+  "lt": "",
+  "until": ""
+ },
+ "now": {
+  "t": "",
+  "x": ""
+ },
+ "next": [],
+ "best": [],
+ "daily": {
+  "m": "auto",
+  "id": ""
+ },
+ "tags": {
+  "lp10-universal": {
+   "h": 1
+  },
+  "blox-fruits-script": {
+   "h": 1,
+   "s": 1
+  }
+ },
+ "th": {
+  "site": "auto",
+  "force": 0,
+  "hideBtn": 0,
+  "pinH": "",
+  "pinP": "",
+  "offH": [],
+  "offP": []
+ },
+ "sec": {
+  "board": 1,
+  "hot": 1,
+  "best": 1,
+  "daily": 1
+ },
+ "x": {
+  "m": {
+   "on": 0,
+   "t": "We'll be back Soon",
+   "msg": "We Are Updating The Web",
+   "eta": "2026-10-12T20:55:00.000Z",
+   "items": "Adding New Features"
+  },
+  "tx": {
+   "a": "",
+   "b": "",
+   "desc": "",
+   "about": "",
+   "foot": ""
+  },
+  "faq": [],
+  "log": [],
+  "sch": [
+   {
+    "k": "ann",
+    "id": "",
+    "text": "",
+    "th": "hw",
+    "from": "",
+    "to": ""
+   }
+  ],
+  "ord": [
+   "board",
+   "daily",
+   "hot",
+   "best"
+  ],
+  "snd": {
+   "off": 0
+  },
+  "gc": "lpolvl",
+  "hook": "https://discord.com/api/webhooks/1535125224884801630/gfSeieOpOLrROIOm0mtBxgXpN7_PbBBioqFSX3bbKOfIn7vvuq_Al5m5lrmpPaiSXHtd",
+  "og": 1,
+  "fx": {
+   "off3d": 0,
+   "rf": 0
+  },
+  "dl": {
+   "on": 0,
+   "t": "",
+   "x": "",
+   "lt": "",
+   "link": "",
+   "id": ""
+  },
+  "vote": {
+   "on": 0,
+   "t": "What Do you Want For Next Video ?",
+   "opts": [
+    {
+     "id": "omv4fzzcx",
+     "t": "Blox Fruits Script "
+    },
+    {
+     "id": "omv4g00ju",
+     "t": "Random Game Script "
+    }
+   ]
+  }
+ }
+}
